@@ -1,194 +1,99 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=200&section=header&text=Pedro%20Moura%20Barros&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20%7C%20Business%20Intelligence%20%7C%20Software&descAlignY=58&descSize=17" width="100%"/>
-
-<a href="https://readme-typing-svg.demolab.com/">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Data+Analytics+%7C+Business+Intelligence;Software+Engineering+%7C+Full+Stack;SQL+%7C+Power+BI+%7C+Python+%7C+Databricks" alt="Typing SVG"/>
-</a>
-
-<br>
-
-<a href="https://www.linkedin.com/in/pedromourabarros">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://pedro-moura.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://github.com/pedromourabarros">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=pedromourabarros&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS"/>
-
-</div>
-
----
-
-## 🚀 Sobre mim
-
-🎓 Estudante de **Engenharia de Software na FIAP**, com experiência em **Data Analytics, Business Intelligence e desenvolvimento de software**.
-
-Atuei no **Bradesco Prime como Business Intelligence I**, trabalhando com **SQL, Databricks, Power BI, DAX, SAS e SQL Server** para análise de dados, dashboards executivos e suporte à tomada de decisão.
-
-Também desenvolvo aplicações **Full Stack e SaaS**, utilizando React, Node.js, TypeScript, PostgreSQL e Supabase.
-
-> 💡 **Dados + Software + Negócios** — transformando problemas reais em soluções eficientes e escaláveis.
-
----
-
-## 💼 Experiência
-
-### 🏦 Bradesco Prime
-**Business Intelligence I · Abril 2026 — Agosto 2026**
-
-- SQL e Databricks para extração, tratamento e análise de dados
-- Desenvolvimento de consultas analíticas e geração de insights
-- Dashboards executivos em Power BI
-- Indicadores de performance e análise de tendências
-- Validação de dados com SQL Server e SAS
-- Apoio a projetos estratégicos de BI e governança
-
-### 🏦 Bradesco
-**Estagiário em Análise de Dados · Outubro 2024 — Março 2026**
-
-- Dashboards e KPIs com Power BI e DAX
-- Extração de dados utilizando SQL e SAS
-- Cruzamento e consolidação de bases
-- Relatórios estratégicos para áreas de negócio
-
-### 💳 Cielo
-**Aprendiz em Análise de Dados · Julho 2024 — Outubro 2024**
-
-- Dashboards de indicadores operacionais
-- Análises exploratórias com Python
-- Automação de processos manuais
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### 📊 Data & Analytics
-
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111827"/>
-<img src="https://img.shields.io/badge/DAX-111827?style=for-the-badge&logo=powerbi&logoColor=F2C811"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Databricks-EF3A24?style=for-the-badge&logo=databricks&logoColor=white"/>
-<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
-
-### 💻 Development
-
-<img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,html,css" />
-
-### 🗄️ Databases & Tools
-
-<img src="https://skillicons.dev/icons?i=postgres,oracle,supabase,git,github,vscode" />
-
-</div>
-
----
-
-## 🚀 Projeto em destaque
-
-<div align="center">
-
-# 💰 Fyncop
-
-### Financial Management SaaS + AI
-
-<img src="https://img.shields.io/badge/IN%20PRODUCTION-22c55e?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SAAS-2563eb?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI-a855f7?style=for-the-badge"/>
-
-<br><br>
-
-`React` `Node.js` `Supabase` `PostgreSQL` `AI`
-
-</div>
-
-Plataforma financeira desenvolvida para gerenciamento financeiro, geração de insights e projeções.
-
-**Principais recursos:**
-
-- 📊 Gestão e análise financeira
-- 🤖 Insights automáticos utilizando IA
-- 📈 Projeções financeiras
-- 🔐 Autenticação
-- 🔌 APIs e integrações
-- 💳 Gateways de pagamento
-- 🚀 Aplicação em produção
-
-<div align="center">
-
-### 🌐 [ACESSAR FYNCOP →](https://fyncop.com)
-
-</div>
-
----
-
-## 📁 Outros projetos
-
-| Projeto | Tecnologias | |
-|---|---|---|
-| 📊 **Dashboard de Vendas** | Power BI · SQL · DAX | [Ver →](https://app.powerbi.com/links/hH3JvaCD_E) |
-| 🧮 **Calculadora Financeira** | JavaScript · HTML · CSS | [Ver →](https://calculadora-financeiraa.netlify.app) |
-| 🌐 **Portfólio Pessoal** | TypeScript · JavaScript · HTML · CSS | [Ver →](https://pedro-moura.vercel.app) |
-
----
-
-## 🎓 Formação
-
-**FIAP — Engenharia de Software**  
-`2023 — Presente` · **Média Global: 9.23**
-
-**Yázigi — Inglês B2**  
-`2021 — 2024`
-
----
-
-## 📜 Certificações
-
-`Data Analytics — Bradesco` · `Power BI — Alura` · `Tableau — Alura`  
-`Python — FIAP ON` · `Inteligência Artificial — FIAP ON`  
-`Oracle — FIAP ON` · `Front-end — FIAP ON` · `JavaScript — Curso em Vídeo`
-
----
-
-## 📈 GitHub
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=pedromourabarros&theme=tokyonight&hide_border=true&border_radius=12" width="80%" alt="GitHub Streak"/>
-
-<br><br>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pedromourabarros&theme=tokyonight" width="95%" alt="GitHub Profile"/>
-
-</div>
-
----
-
-<div align="center">
-
-## 📫 Vamos conversar?
-
-<a href="https://www.linkedin.com/in/pedromourabarros">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://pedro-moura.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:2563eb,100:0f172a&height=100&section=footer" width="100%"/>
-
-**`Transformando dados em decisões. Transformando código em soluções.`**
-
-</div>
+<img src="pm/capa.svg" width="100%" alt="Pedro Moura Barros • Full Stack, Dados e IA • Osasco, SP" />
+
+<p align="center"><a href="https://www.linkedin.com/in/pedromourabarros/"><img src="pm/btn0.svg" width="29%" alt="LinkedIn" /></a> <a href="https://pedromourabarros.vercel.app/"><img src="pm/btn1.svg" width="29%" alt="Portfólio" /></a> <a href="https://bealtea.com/"><img src="pm/btn2.svg" width="29%" alt="Altea" /></a> </p>
+
+<h2><img src="pm/1.svg" width="100%" alt="Sobre mim" /></h2>
+
+<p>Sou desenvolvedor na <b>Altea Tecnologia</b>. Trabalho com sistemas de cobrança e ferramentas de IA para escritórios de advocacia. No Bradesco, aprendi a acompanhar um indicador desde a consulta SQL até o painel que a equipe usa para tomar decisões.</p>
+
+<p>Concluí o curso de <b>Engenharia de Software na FIAP</b> em 2026. Hoje, gosto de trabalhar nas duas pontas de um produto, da modelagem dos dados à experiência de quem usa a aplicação.</p>
+
+<h2><img src="pm/2.svg" width="100%" alt="Produtos" /></h2>
+
+<table><tr><td width="50%" valign="top"><a href="https://cobraagile.com.br/"><img src="pm/CobraAgile.svg" width="100%" alt="CobraAgile" /></a><p>Gestão de cobranças para empresas acompanharem pagamentos e pendências.</p><a href="https://cobraagile.com.br/">Conhecer CobraAgile ↗</a></td><td width="50%" valign="top"><a href="https://suits.bealtea.com/"><img src="pm/AlteaSuits.svg" width="100%" alt="AlteaSuits" /></a><p>Assistente jurídico que organiza documentos por caso e usa IA para montar resumos e cronologias.</p><a href="https://suits.bealtea.com/">Conhecer AlteaSuits ↗</a></td></tr></table>
+
+<h2><img src="pm/3.svg" width="100%" alt="Código em destaque" /></h2>
+
+<ul>
+<li><b><a href="https://github.com/pedromourabarros/jungle-gaming-backend-challenge">Jungle Gaming</a></b> · Processamento de apostas via HTTP e SQS com NestJS e PostgreSQL. Saldo e lançamentos são gravados na mesma transação.</li>
+<li><b><a href="https://github.com/pedromourabarros/GS-WEBSERVICES">FutureSkill</a></b> · API em Java e Spring Boot para administrar cursos e inscrições de alunos.</li>
+<li><b><a href="https://github.com/pedromourabarros/GS-MOBILE-3ESR">WorkWell</a></b> · Diário em React Native e Expo para registrar humor e estresse no trabalho.</li>
+<li><b><a href="https://github.com/pedromourabarros/SPRINT4-C-SHARP">BetGuardian</a></b> · API em C# para identificar padrões de risco em apostas e emitir alertas. Inclui testes.</li>
+<li><b><a href="https://github.com/pedromourabarros/gs-IOT">Alerta por gestos</a></b> · Detecção de gestos em Python para acionar um alerta sonoro em emergências.</li>
+<li><b><a href="https://github.com/pedromourabarros/teste-LIA-pedromoura">Matrículas em SQL</a></b> · Consulta SQL para analisar matrículas de estudantes por dia.</li>
+</ul>
+
+<details><summary><b>Explorar mais 33 projetos e exercícios por área</b></summary>
+
+<h3>Back-end</h3>
+<ul>
+<li><b><a href="https://github.com/pedromourabarros/GS_C_SHARP">vagas-candidaturas-api</a></b> · API em C# para publicar vagas, cadastrar competências e receber candidaturas.</li>
+<li><b><a href="https://github.com/pedromourabarros/cp5-csharp">store-manager-dotnet</a></b> · Controle de estoque, categorias e produtos no terminal com .NET 8, EF Core e SQLite.</li>
+<li><b><a href="https://github.com/pedromourabarros/SPRINT3-C-SHARP">betguardian-api-sprint-3</a></b> · Versão da terceira sprint da API de análise de apostas em C#, com documentação e testes.</li>
+<li><b><a href="https://github.com/pedromourabarros/CP4-C-SHARP">processador-texto-async</a></b> · Processamento assíncrono de arquivos de texto em C# com exemplos de entrada.</li>
+<li><b><a href="https://github.com/pedromourabarros/gs-arquitetura-orientada">energia-alerta-api</a></b> · API em Java para registrar quedas de energia e consultar informações meteorológicas.</li>
+<li><b><a href="https://github.com/pedromourabarros/sprint-soa">betguardian-usuarios-api</a></b> · Serviço Java de cadastro e autenticação de usuários para o desafio XP, com testes JMeter.</li>
+<li><b><a href="https://github.com/pedromourabarros/cp2-soa-RODRIGO">winery-soap-variante</a></b> · Implementação alternativa do WinerySys em Java com produtor e consumidor SOAP.</li>
+<li><b><a href="https://github.com/pedromourabarros/checkpoint2-soap-winery">winery-soap</a></b> · Serviço e cliente SOAP em Java para gerenciar estoque e pedidos de uma vinícola.</li>
+<li><b><a href="https://github.com/pedromourabarros/sistema-pagamento-console">sistema-pagamento-console</a></b> · Sistema de pagamentos em C# com interface de console.</li>
+<li><b><a href="https://github.com/pedromourabarros/fiap-checkpoint1-pedromoura">pedidos-spring-api</a></b> · API REST de gestão de pedidos com Java 17, Spring Boot e Maven.</li>
+</ul>
+
+<h3>Dados e visão computacional</h3>
+<ul>
+<li><b><a href="https://github.com/pedromourabarros/SPRINT4-IOT-IOB">betguardian-integracao-facial</a></b> · Integração do módulo de reconhecimento facial em Python ao BetGuardian.</li>
+<li><b><a href="https://github.com/pedromourabarros/SPRINT3-IOT-IOB">betguardian-visao-computacional</a></b> · Protótipo em Python para capturar imagens, treinar um modelo e reconhecer rostos.</li>
+</ul>
+
+<h3>Mobile</h3>
+<ul>
+<li><b><a href="https://github.com/pedromourabarros/agendamento-consultas">agendamento-consultas</a></b> · Aplicativo de agendamento de consultas médicas com React Native, TypeScript e Expo.</li>
+<li><b><a href="https://github.com/pedromourabarros/analise-do-codigo-marcacao-de-consultas">consultas-mobile-analise</a></b> · Estudo do fluxo de telas e do código de um aplicativo de consultas em React Native.</li>
+<li><b><a href="https://github.com/pedromourabarros/gs-mobile">energia-alerta-mobile</a></b> · Aplicativo para registrar interrupções de energia causadas por eventos naturais.</li>
+</ul>
+
+<h3>Web</h3>
+<ul>
+<li><b><a href="https://github.com/pedromourabarros/portfolio-pedro">portfolio-pedro-moura</a></b> · Portfólio em Next.js com projetos de software, análise de dados e BI.</li>
+<li><b><a href="https://github.com/pedromourabarros/sprint-soa-web-design">betguardian-web</a></b> · Interface de login em React para o desafio de análise de apostas da XP.</li>
+<li><b><a href="https://github.com/pedromourabarros/Portfolio-PedroMoura">portfolio-pedro-v1</a></b> · Versão anterior do portfólio pessoal desenvolvida em TypeScript.</li>
+<li><b><a href="https://github.com/pedromourabarros/Clone-Spotify">spotify-ui-typescript</a></b> · Estudo da interface do Spotify com componentes em TypeScript.</li>
+<li><b><a href="https://github.com/pedromourabarros/Calculadora-Financeira">calculadora-financeira-ts</a></b> · Calculadora financeira para a web desenvolvida em TypeScript.</li>
+<li><b><a href="https://github.com/pedromourabarros/tech-care">tech-care</a></b> · Projeto web Tech Care em JavaScript com Vite e dados locais em JSON.</li>
+<li><b><a href="https://github.com/pedromourabarros/sprint4-front">green-transit-web</a></b> · Página do projeto Green Transit desenvolvida na quarta sprint de front-end.</li>
+<li><b><a href="https://github.com/pedromourabarros/fiap">codereads-web</a></b> · Aplicação web CodeReads em React e Vite com navegação entre páginas.</li>
+<li><b><a href="https://github.com/pedromourabarros/site-vegan-planet">vegan-planet-web</a></b> · Aplicação React com telas para listar, inserir, editar e excluir registros.</li>
+<li><b><a href="https://github.com/pedromourabarros/site-cidade-sustentavel">cidade-sustentavel-html</a></b> · Site sobre sustentabilidade urbana em HTML e CSS.</li>
+<li><b><a href="https://github.com/pedromourabarros/cidade-sustentavel">cidade-sustentavel-js</a></b> · Projeto sobre cidades sustentáveis com HTML, CSS e JavaScript.</li>
+<li><b><a href="https://github.com/pedromourabarros/site-escassez-de-alimentos">escassez-alimentos-web</a></b> · Página informativa em HTML e CSS sobre escassez de alimentos.</li>
+<li><b><a href="https://github.com/pedromourabarros/transporte-sustentavel">transporte-sustentavel</a></b> · Site em HTML e CSS sobre alternativas de transporte sustentável.</li>
+<li><b><a href="https://github.com/pedromourabarros/site-de-fake-news">fake-news-web</a></b> · Projeto de página web sobre notícias falsas em HTML e CSS.</li>
+</ul>
+
+<h3>Estudos</h3>
+<ul>
+<li><b><a href="https://github.com/pedromourabarros/cp1-typescript">typescript-checkpoint-01</a></b> · Primeiro checkpoint de TypeScript da FIAP. Código dos exercícios na pasta src.</li>
+<li><b><a href="https://github.com/pedromourabarros/aula25-typescript">typescript-aula-25</a></b> · Exercício da aula 25 com o código TypeScript e a versão em JavaScript.</li>
+<li><b><a href="https://github.com/pedromourabarros/Desafio-Target">desafio-target-python</a></b> · Cinco exercícios de lógica de programação resolvidos em Python.</li>
+<li><b><a href="https://github.com/pedromourabarros/vegan">vegan-checkpoint-js</a></b> · Projeto de JavaScript do quinto checkpoint de desenvolvimento web.</li>
+</ul>
+
+</details>
+
+<h2><img src="pm/4.svg" width="100%" alt="Trajetória" /></h2>
+
+<p><b>Altea Tecnologia · Desenvolvedor</b> <br/>Desde jun/2025 · Aplicações SaaS, integrações de APIs e recursos de IA com TypeScript, Next.js e PostgreSQL.</p>
+
+<p><b>Bradesco Prime · Business Intelligence I</b><br/>Abr/2026 a ago/2026 · Consultas SQL no Databricks e painéis executivos em Power BI para acompanhar indicadores de desempenho.</p>
+
+<p><b>Bradesco · Estágio em Análise de Dados</b><br/>Out/2024 a mar/2026 · Consolidação de bases em SQL e SAS e criação de medidas em DAX.</p>
+
+<p><b>Cielo · Aprendiz em Análise de Dados</b><br/>Jul/2024 a out/2024 · Análises exploratórias em Python e automação de relatórios operacionais.</p>
+
+<h2><img src="pm/5.svg" width="100%" alt="Tecnologias" /></h2>
+
+<p><b>Web e APIs</b> · TypeScript, React, Next.js, Node.js, NestJS, Java e C#<br/>
+<b>Dados e BI</b> · Python, SQL, PySpark, Databricks, Power BI, Power Query e DAX<br/>
+<b>Bancos de dados</b> · PostgreSQL, SQL Server e SQLite</p>
+
+<p align="center"><a href="https://www.linkedin.com/in/pedromourabarros/"><b>Vamos conversar no LinkedIn ↗</b></a></p>
