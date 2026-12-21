@@ -4,24 +4,25 @@
 
 <h2><img src="pm/1.svg" width="100%" alt="Sobre mim" /></h2>
 
-<p>Sou desenvolvedor na <b>Altea Tecnologia</b>. Trabalho com sistemas de cobrança e ferramentas de IA para escritórios de advocacia. No Bradesco, aprendi a acompanhar um indicador desde a consulta SQL até o painel que a equipe usa para tomar decisões.</p>
+<img src="pm/about-card.svg" width="100%" alt="Desenvolvedor full stack na Altea. Engenharia de Software pela FIAP. Experiência em BI no Bradesco e na Cielo." />
 
-<p>Concluí o curso de <b>Engenharia de Software na FIAP</b> em 2026. Hoje, gosto de trabalhar nas duas pontas de um produto, da modelagem dos dados à experiência de quem usa a aplicação.</p>
+<h2><img src="pm/2.svg" width="100%" alt="Trajetória" /></h2>
 
-<h2><img src="pm/2.svg" width="100%" alt="Produtos" /></h2>
+<img src="pm/achievements.svg" width="100%" alt="Altea · Desenvolvimento | Bradesco · Business Intelligence | Cielo · Análise de dados" />
 
-<table><tr><td width="50%" valign="top"><a href="https://cobraagile.com.br/"><img src="pm/CobraAgile.svg" width="100%" alt="CobraAgile" /></a><p>Gestão de cobranças para empresas acompanharem pagamentos e pendências.</p><a href="https://cobraagile.com.br/">Conhecer CobraAgile ↗</a></td><td width="50%" valign="top"><a href="https://suits.bealtea.com/"><img src="pm/AlteaSuits.svg" width="100%" alt="AlteaSuits" /></a><p>Assistente jurídico que organiza documentos por caso e usa IA para montar resumos e cronologias.</p><a href="https://suits.bealtea.com/">Conhecer AlteaSuits ↗</a></td></tr></table>
+<h2><img src="pm/3.svg" width="100%" alt="Projetos" /></h2>
 
-<h2><img src="pm/3.svg" width="100%" alt="Código em destaque" /></h2>
+<p align="center">
+<a href="https://github.com/pedromourabarros/jungle-gaming-backend-challenge"><img src="pm/projeto0.svg" width="49%" alt="Jungle Gaming · Processa apostas por HTTP e filas. Saldo e lançamentos são gravados juntos em uma única transação no banco de dados." /></a> <a href="https://github.com/pedromourabarros/GS-MOBILE-3ESR"><img src="pm/projeto1.svg" width="49%" alt="WorkWell · Diário de bem-estar para registrar humor, nível de estresse e comentários sobre cada dia de trabalho." /></a>
+</p>
 
-<ul>
-<li><b><a href="https://github.com/pedromourabarros/jungle-gaming-backend-challenge">Jungle Gaming</a></b> · Processamento de apostas via HTTP e SQS com NestJS e PostgreSQL. Saldo e lançamentos são gravados na mesma transação.</li>
-<li><b><a href="https://github.com/pedromourabarros/GS-WEBSERVICES">FutureSkill</a></b> · API em Java e Spring Boot para administrar cursos e inscrições de alunos.</li>
-<li><b><a href="https://github.com/pedromourabarros/GS-MOBILE-3ESR">WorkWell</a></b> · Diário em React Native e Expo para registrar humor e estresse no trabalho.</li>
-<li><b><a href="https://github.com/pedromourabarros/SPRINT4-C-SHARP">BetGuardian</a></b> · API em C# para identificar padrões de risco em apostas e emitir alertas. Inclui testes.</li>
-<li><b><a href="https://github.com/pedromourabarros/gs-IOT">Alerta por gestos</a></b> · Detecção de gestos em Python para acionar um alerta sonoro em emergências.</li>
-<li><b><a href="https://github.com/pedromourabarros/teste-LIA-pedromoura">Matrículas em SQL</a></b> · Consulta SQL para analisar matrículas de estudantes por dia.</li>
-</ul>
+<p align="center">
+<a href="https://github.com/pedromourabarros/GS-WEBSERVICES"><img src="pm/projeto2.svg" width="49%" alt="FutureSkill · Permite que administradores publiquem cursos e que alunos consultem as opções e façam suas inscrições." /></a> <a href="https://github.com/pedromourabarros/SPRINT4-C-SHARP"><img src="pm/projeto3.svg" width="49%" alt="BetGuardian · Analisa padrões de apostas e emite alertas de risco. Inclui testes da API e sugestões de atividades alternativas." /></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/pedromourabarros/gs-IOT"><img src="pm/projeto4.svg" width="49%" alt="Alerta por gestos · Reconhece um gesto de emergência pela câmera e aciona um alerta sonoro para chamar a atenção de quem estiver perto." /></a> <a href="https://github.com/pedromourabarros/teste-LIA-pedromoura"><img src="pm/projeto5.svg" width="49%" alt="Matrículas em SQL · Agrupa registros de estudantes por data para acompanhar a evolução diária do número de matrículas." /></a>
+</p>
 
 <details><summary><b>Explorar mais 33 projetos e exercícios por área</b></summary>
 
@@ -80,7 +81,19 @@
 
 </details>
 
-<h2><img src="pm/4.svg" width="100%" alt="Trajetória" /></h2>
+<h2><img src="pm/4.svg" width="100%" alt="Produtos" /></h2>
+
+<p align="center">
+<a href="https://cobraagile.com.br/"><img src="pm/CobraAgile.svg" width="49%" alt="CobraAgile · Organiza cobranças e permite acompanhar os pagamentos recebidos e os valores que ainda estão pendentes." /></a> <a href="https://suits.bealtea.com/"><img src="pm/AlteaSuits.svg" width="49%" alt="AlteaSuits · Reúne documentos por processo e usa IA para resumir os autos e montar uma cronologia dos acontecimentos." /></a>
+</p>
+
+<h2><img src="pm/5.svg" width="100%" alt="Tecnologias" /></h2>
+
+<img src="pm/stack.svg" width="100%" alt="TypeScript, React, Next.js, Node.js, NestJS, Java, C#, Python, SQL, Databricks e Power BI" />
+
+<details><summary>Ver trajetória e tecnologias em texto</summary>
+
+
 
 <p><b>Altea Tecnologia · Desenvolvedor</b> <br/>Desde jun/2025 · Aplicações SaaS, integrações de APIs e recursos de IA com TypeScript, Next.js e PostgreSQL.</p>
 
@@ -90,10 +103,12 @@
 
 <p><b>Cielo · Aprendiz em Análise de Dados</b><br/>Jul/2024 a out/2024 · Análises exploratórias em Python e automação de relatórios operacionais.</p>
 
-<h2><img src="pm/5.svg" width="100%" alt="Tecnologias" /></h2>
+
 
 <p><b>Web e APIs</b> · TypeScript, React, Next.js, Node.js, NestJS, Java e C#<br/>
 <b>Dados e BI</b> · Python, SQL, PySpark, Databricks, Power BI, Power Query e DAX<br/>
 <b>Bancos de dados</b> · PostgreSQL, SQL Server e SQLite</p>
+
+</details>
 
 <p align="center"><a href="https://www.linkedin.com/in/pedromourabarros/"><b>Vamos conversar no LinkedIn ↗</b></a></p>
