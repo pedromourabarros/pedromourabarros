@@ -1,6 +1,6 @@
 <img src="pm/capa.svg" width="100%" alt="Pedro Moura Barros • Full Stack, Dados e IA • Osasco, SP" />
 
-<p align="center"><a href="https://www.linkedin.com/in/pedromourabarros/"><img src="pm/btn0.svg" width="29%" alt="LinkedIn" /></a> <a href="https://pedromourabarros.vercel.app/"><img src="pm/btn1.svg" width="29%" alt="Portfólio" /></a> <a href="https://bealtea.com/"><img src="pm/btn2.svg" width="29%" alt="Altea" /></a> </p>
+<p align="center"><a href="https://www.linkedin.com/in/pedromourabarros/"><img src="pm/btn0.svg" width="18%" alt="LinkedIn ↗" /></a> <a href="https://github.com/pedromourabarros/pedromourabarros/raw/refs/heads/main/cv/Pedro_Moura_Barros_CV_PT.pdf"><img src="pm/cv-pt.svg" width="30%" alt="Baixar currículo em português (PDF)" /></a> <a href="https://github.com/pedromourabarros/pedromourabarros/raw/refs/heads/main/cv/Pedro_Moura_Barros_CV_EN.pdf"><img src="pm/cv-en.svg" width="14%" alt="Download CV in English (PDF)" /></a> <a href="https://pedromourabarros.vercel.app/"><img src="pm/btn1.svg" width="19%" alt="Portfólio ↗" /></a> <a href="https://bealtea.com/"><img src="pm/btn2.svg" width="14%" alt="Altea ↗" /></a> </p>
 
 <h2><img src="pm/1.svg" width="100%" alt="Sobre mim" /></h2>
 
