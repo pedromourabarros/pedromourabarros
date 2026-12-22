@@ -4,7 +4,7 @@
 
 <h2><picture><source media="(max-width: 767px)" srcset="pm/1-mobile.svg" /><img src="pm/1.svg" width="100%" alt="Sobre mim" /></picture></h2>
 
-<picture><source media="(max-width: 767px)" srcset="pm/about-card-mobile.svg" /><img src="pm/about-card.svg" width="100%" alt="Desenvolvedor full stack na Altea. Engenharia de Software pela FIAP. Experiência em BI no Bradesco e na Cielo." /></picture>
+<picture><source media="(max-width: 767px)" srcset="pm/about-card-mobile.svg" /><img src="pm/sobre.svg" width="100%" alt="Desenvolvedor full stack na Altea. Engenharia de Software pela FIAP. Experiência em BI no Bradesco e na Cielo." /></picture>
 
 <h2><picture><source media="(max-width: 767px)" srcset="pm/2-mobile.svg" /><img src="pm/2.svg" width="100%" alt="Trajetória" /></picture></h2>
 
