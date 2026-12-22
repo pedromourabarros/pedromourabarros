@@ -13,7 +13,7 @@
 <h2><picture><source media="(max-width: 767px)" srcset="pm/3-mobile.svg" /><img src="pm/3.svg" width="100%" alt="Projetos" /></picture></h2>
 
 <p align="center">
-<a href="https://github.com/pedromourabarros/jungle-gaming-backend-challenge"><picture><source media="(max-width: 767px)" srcset="pm/projeto0-mobile.svg" /><img src="pm/projeto0.svg" width="412" alt="Jungle Gaming · DESAFIO TÉCNICO · Processa apostas via HTTP e SQS. Uma única transação grava o saldo, os lançamentos e as mensagens de entrada e saída." /></picture></a> <a href="https://github.com/pedromourabarros/matriculas-diarias-sql"><picture><source media="(max-width: 767px)" srcset="pm/projeto5-mobile.svg" /><img src="pm/projeto5.svg" width="412" alt="Matrículas em SQL · EXERCÍCIO TÉCNICO · Calcula a receita e o total de matrículas por escola. Usa funções de janela para comparar acumulados e médias móveis." /></picture></a>
+<a href="https://github.com/pedromourabarros/payflow-data-engineering"><picture><source media="(max-width: 767px)" srcset="pm/payflow-mobile.svg" /><img src="pm/payflow.svg" width="412" alt="PayFlow · Conciliação de 18 mil pedidos simulados com Python, SQL e Power BI." /></picture></a> <a href="https://github.com/pedromourabarros/jungle-gaming-backend-challenge"><picture><source media="(max-width: 767px)" srcset="pm/projeto0-mobile.svg" /><img src="pm/projeto0.svg" width="412" alt="Jungle Gaming · DESAFIO TÉCNICO · Processa apostas via HTTP e SQS. Uma única transação grava o saldo, os lançamentos e as mensagens de entrada e saída." /></picture></a>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 <a href="https://github.com/pedromourabarros/betguardian-api"><picture><source media="(max-width: 767px)" srcset="pm/projeto3-mobile.svg" /><img src="pm/projeto3.svg" width="412" alt="BetGuardian · FIAP · EQUIPE DE 4 · Analisa padrões de apostas, emite alertas de risco e sugere atividades alternativas. Inclui testes da API em .NET." /></picture></a> <a href="https://github.com/pedromourabarros/alerta-gestos-python"><picture><source media="(max-width: 767px)" srcset="pm/projeto4-mobile.svg" /><img src="pm/projeto4.svg" width="412" alt="Alerta por gestos · FIAP · EM DUPLA · Usa a webcam para detectar uma mão aberta e emitir um alerta sonoro. O processamento das imagens acontece no próprio dispositivo." /></picture></a>
 </p>
 
-<details><summary><b>Explorar mais 33 projetos e exercícios por área</b></summary>
+<details><summary><b>Explorar mais 34 projetos e exercícios por área</b></summary>
 
 <h3>Back-end</h3>
 <ul>
@@ -42,6 +42,7 @@
 
 <h3>Dados e visão computacional</h3>
 <ul>
+<li><b><a href="https://github.com/pedromourabarros/matriculas-diarias-sql">Matrículas em SQL</a></b> · Receita por escola, acumulados e médias móveis com PostgreSQL.</li>
 <li><b><a href="https://github.com/pedromourabarros/betguardian-integracao-facial">BetGuardian · Integração facial</a></b> · Integração do módulo de reconhecimento facial em Python ao BetGuardian.</li>
 <li><b><a href="https://github.com/pedromourabarros/betguardian-visao-computacional">BetGuardian · Visão computacional</a></b> · Protótipo em Python para capturar imagens, treinar um modelo e reconhecer rostos.</li>
 </ul>
