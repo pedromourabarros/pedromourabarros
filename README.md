@@ -1,27 +1,27 @@
-<img src="pm/capa.svg" width="100%" alt="Pedro Moura Barros • Full Stack, Dados e IA • Osasco, SP" />
+<picture><source media="(max-width: 767px)" srcset="pm/capa-mobile.svg" /><img src="pm/capa.svg" width="100%" alt="Pedro Moura Barros • Full Stack, Dados e IA • Osasco, SP" /></picture>
 
-<p align="center"><a href="https://www.linkedin.com/in/pedromourabarros/"><img src="pm/btn0.svg" width="18%" alt="LinkedIn ↗" /></a> <a href="https://github.com/pedromourabarros/pedromourabarros/raw/refs/heads/main/cv/Pedro_Moura_Barros_CV_PT.pdf"><img src="pm/cv-pt.svg" width="30%" alt="Baixar currículo em português (PDF)" /></a> <a href="https://github.com/pedromourabarros/pedromourabarros/raw/refs/heads/main/cv/Pedro_Moura_Barros_CV_EN.pdf"><img src="pm/cv-en.svg" width="14%" alt="Download CV in English (PDF)" /></a> <a href="https://pedromourabarros.vercel.app/"><img src="pm/btn1.svg" width="19%" alt="Portfólio ↗" /></a> <a href="https://bealtea.com/"><img src="pm/btn2.svg" width="14%" alt="Altea ↗" /></a> </p>
+<p align="center"><a href="https://www.linkedin.com/in/pedromourabarros/"><img src="pm/btn0.svg" width="108" alt="LinkedIn ↗" /></a> <a href="https://github.com/pedromourabarros/pedromourabarros/raw/refs/heads/main/cv/Pedro_Moura_Barros_CV_PT.pdf"><img src="pm/cv-pt.svg" width="180" alt="Baixar currículo em português (PDF)" /></a> <a href="https://github.com/pedromourabarros/pedromourabarros/raw/refs/heads/main/cv/Pedro_Moura_Barros_CV_EN.pdf"><img src="pm/cv-en.svg" width="84" alt="Download CV in English (PDF)" /></a> <a href="https://pedromourabarros.vercel.app/"><img src="pm/btn1.svg" width="114" alt="Portfólio ↗" /></a> <a href="https://bealtea.com/"><img src="pm/btn2.svg" width="84" alt="Altea ↗" /></a> </p>
 
-<h2><img src="pm/1.svg" width="100%" alt="Sobre mim" /></h2>
+<h2><picture><source media="(max-width: 767px)" srcset="pm/1-mobile.svg" /><img src="pm/1.svg" width="100%" alt="Sobre mim" /></picture></h2>
 
-<img src="pm/about-card.svg" width="100%" alt="Desenvolvedor full stack na Altea. Engenharia de Software pela FIAP. Experiência em BI no Bradesco e na Cielo." />
+<picture><source media="(max-width: 767px)" srcset="pm/about-card-mobile.svg" /><img src="pm/about-card.svg" width="100%" alt="Desenvolvedor full stack na Altea. Engenharia de Software pela FIAP. Experiência em BI no Bradesco e na Cielo." /></picture>
 
-<h2><img src="pm/2.svg" width="100%" alt="Trajetória" /></h2>
+<h2><picture><source media="(max-width: 767px)" srcset="pm/2-mobile.svg" /><img src="pm/2.svg" width="100%" alt="Trajetória" /></picture></h2>
 
-<img src="pm/achievements.svg" width="100%" alt="Altea · Desenvolvimento | Bradesco · Business Intelligence | Cielo · Análise de dados" />
+<picture><source media="(max-width: 767px)" srcset="pm/achievements-mobile.svg" /><img src="pm/achievements.svg" width="100%" alt="Altea · Desenvolvimento | Bradesco · Business Intelligence | Cielo · Análise de dados" /></picture>
 
-<h2><img src="pm/3.svg" width="100%" alt="Projetos" /></h2>
+<h2><picture><source media="(max-width: 767px)" srcset="pm/3-mobile.svg" /><img src="pm/3.svg" width="100%" alt="Projetos" /></picture></h2>
 
 <p align="center">
-<a href="https://github.com/pedromourabarros/jungle-gaming-backend-challenge"><img src="pm/projeto0.svg" width="49%" alt="Jungle Gaming · Processa apostas por HTTP e filas. Saldo e lançamentos são gravados juntos em uma única transação no banco de dados." /></a> <a href="https://github.com/pedromourabarros/workwell-mobile"><img src="pm/projeto1.svg" width="49%" alt="WorkWell · Diário de bem-estar para registrar humor, nível de estresse e comentários sobre cada dia de trabalho." /></a>
+<a href="https://github.com/pedromourabarros/jungle-gaming-backend-challenge"><img src="pm/projeto0.svg" width="412" alt="Jungle Gaming · Processa apostas por HTTP e filas. Saldo e lançamentos são gravados juntos em uma única transação no banco de dados." /></a> <a href="https://github.com/pedromourabarros/workwell-mobile"><img src="pm/projeto1.svg" width="412" alt="WorkWell · Diário de bem-estar para registrar humor, nível de estresse e comentários sobre cada dia de trabalho." /></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/pedromourabarros/futureskill-api"><img src="pm/projeto2.svg" width="49%" alt="FutureSkill · Permite que administradores publiquem cursos e que alunos consultem as opções e façam suas inscrições." /></a> <a href="https://github.com/pedromourabarros/betguardian-api"><img src="pm/projeto3.svg" width="49%" alt="BetGuardian · Analisa padrões de apostas e emite alertas de risco. Inclui testes da API e sugestões de atividades alternativas." /></a>
+<a href="https://github.com/pedromourabarros/futureskill-api"><img src="pm/projeto2.svg" width="412" alt="FutureSkill · Permite que administradores publiquem cursos e que alunos consultem as opções e façam suas inscrições." /></a> <a href="https://github.com/pedromourabarros/betguardian-api"><img src="pm/projeto3.svg" width="412" alt="BetGuardian · Analisa padrões de apostas e emite alertas de risco. Inclui testes da API e sugestões de atividades alternativas." /></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/pedromourabarros/alerta-gestos-python"><img src="pm/projeto4.svg" width="49%" alt="Alerta por gestos · Reconhece um gesto de emergência pela câmera e aciona um alerta sonoro para chamar a atenção de quem estiver perto." /></a> <a href="https://github.com/pedromourabarros/matriculas-diarias-sql"><img src="pm/projeto5.svg" width="49%" alt="Matrículas em SQL · Agrupa registros de estudantes por data para acompanhar a evolução diária do número de matrículas." /></a>
+<a href="https://github.com/pedromourabarros/alerta-gestos-python"><img src="pm/projeto4.svg" width="412" alt="Alerta por gestos · Reconhece um gesto de emergência pela câmera e aciona um alerta sonoro para chamar a atenção de quem estiver perto." /></a> <a href="https://github.com/pedromourabarros/matriculas-diarias-sql"><img src="pm/projeto5.svg" width="412" alt="Matrículas em SQL · Agrupa registros de estudantes por data para acompanhar a evolução diária do número de matrículas." /></a>
 </p>
 
 <details><summary><b>Explorar mais 33 projetos e exercícios por área</b></summary>
@@ -81,29 +81,25 @@
 
 </details>
 
-<h2><img src="pm/4.svg" width="100%" alt="Produtos" /></h2>
+<h2><picture><source media="(max-width: 767px)" srcset="pm/4-mobile.svg" /><img src="pm/4.svg" width="100%" alt="Produtos" /></picture></h2>
 
 <p align="center">
-<a href="https://cobraagile.com.br/"><img src="pm/CobraAgile.svg" width="49%" alt="CobraAgile · Organiza cobranças e permite acompanhar os pagamentos recebidos e os valores que ainda estão pendentes." /></a> <a href="https://suits.bealtea.com/"><img src="pm/AlteaSuits.svg" width="49%" alt="AlteaSuits · Reúne documentos por processo e usa IA para resumir os autos e montar uma cronologia dos acontecimentos." /></a>
+<a href="https://cobraagile.com.br/"><img src="pm/CobraAgile.svg" width="412" alt="CobraAgile · Organiza cobranças e permite acompanhar os pagamentos recebidos e os valores que ainda estão pendentes." /></a> <a href="https://suits.bealtea.com/"><img src="pm/AlteaSuits.svg" width="412" alt="AlteaSuits · Reúne documentos por processo e usa IA para resumir os autos e montar uma cronologia dos acontecimentos." /></a>
 </p>
 
-<h2><img src="pm/5.svg" width="100%" alt="Tecnologias" /></h2>
+<h2><picture><source media="(max-width: 767px)" srcset="pm/5-mobile.svg" /><img src="pm/5.svg" width="100%" alt="Tecnologias" /></picture></h2>
 
-<img src="pm/stack.svg" width="100%" alt="TypeScript, React, Next.js, Node.js, NestJS, Java, C#, Python, SQL, Databricks e Power BI" />
+<picture><source media="(max-width: 767px)" srcset="pm/stack-mobile.svg" /><img src="pm/stack.svg" width="100%" alt="TypeScript, React, Next.js, Node.js, NestJS, Java, C#, Python, SQL, Databricks e Power BI" /></picture>
 
 <details><summary>Ver trajetória e tecnologias em texto</summary>
 
-
-
 <p><b>Altea Tecnologia · Desenvolvedor</b> <br/>Desde jun/2025 · Aplicações SaaS, integrações de APIs e recursos de IA com TypeScript, Next.js e PostgreSQL.</p>
 
-<p><b>Bradesco Prime · Business Intelligence I</b><br/>Abr/2026 a ago/2026 · Consultas SQL no Databricks e painéis executivos em Power BI para acompanhar indicadores de desempenho.</p>
+<p><b>Bradesco Prime · Business Intelligence I</b><br/>Abr/2026 a ago/2026 · Otimizei consultas SQL no Databricks e reduzi de 90 para 30 minutos o tempo de atualização do principal painel da equipe.</p>
 
 <p><b>Bradesco · Estágio em Análise de Dados</b><br/>Out/2024 a mar/2026 · Consolidação de bases em SQL e SAS e criação de medidas em DAX.</p>
 
 <p><b>Cielo · Aprendiz em Análise de Dados</b><br/>Jul/2024 a out/2024 · Análises exploratórias em Python e automação de relatórios operacionais.</p>
-
-
 
 <p><b>Web e APIs</b> · TypeScript, React, Next.js, Node.js, NestJS, Java e C#<br/>
 <b>Dados e BI</b> · Python, SQL, PySpark, Databricks, Power BI, Power Query e DAX<br/>
