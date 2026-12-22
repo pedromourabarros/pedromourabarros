@@ -1,6 +1,6 @@
 <picture><source media="(max-width: 767px)" srcset="pm/capa-mobile.svg" /><img src="pm/capa.svg" width="100%" alt="Pedro Moura Barros • Full Stack, Dados e IA • Osasco, SP" /></picture>
 
-<p align="center"><a href="https://www.linkedin.com/in/pedromourabarros/"><img src="pm/btn0.svg" width="108" alt="LinkedIn ↗" /></a> <a href="https://github.com/pedromourabarros/pedromourabarros/raw/refs/heads/main/cv/Pedro_Moura_Barros_CV_PT.pdf"><img src="pm/cv-pt.svg" width="180" alt="Baixar currículo em português (PDF)" /></a> <a href="https://github.com/pedromourabarros/pedromourabarros/raw/refs/heads/main/cv/Pedro_Moura_Barros_CV_EN.pdf"><img src="pm/cv-en.svg" width="84" alt="Download CV in English (PDF)" /></a> <a href="https://pedromourabarros.vercel.app/"><img src="pm/btn1.svg" width="114" alt="Portfólio ↗" /></a> <a href="https://bealtea.com/"><img src="pm/btn2.svg" width="84" alt="Altea ↗" /></a> </p>
+<p align="center"><a href="https://www.linkedin.com/in/pedromourabarros/"><img src="pm/link-btn0.svg" width="99" alt="LinkedIn ↗" /></a> <a href="https://github.com/pedromourabarros/pedromourabarros/raw/refs/heads/main/cv/Pedro_Moura_Barros_CV_PT.pdf"><img src="pm/link-cv-pt.svg" width="158" alt="Baixar currículo em português (PDF)" /></a> <a href="https://github.com/pedromourabarros/pedromourabarros/raw/refs/heads/main/cv/Pedro_Moura_Barros_CV_EN.pdf"><img src="pm/link-cv-en.svg" width="76" alt="Download CV in English (PDF)" /></a> <a href="https://pedromourabarros.vercel.app/"><img src="pm/link-btn1.svg" width="101" alt="Portfólio ↗" /></a> <a href="https://bealtea.com/"><img src="pm/link-btn2.svg" width="74" alt="Altea ↗" /></a> </p>
 
 <h2><picture><source media="(max-width: 767px)" srcset="pm/1-mobile.svg" /><img src="pm/1.svg" width="100%" alt="Sobre mim" /></picture></h2>
 
@@ -13,15 +13,15 @@
 <h2><picture><source media="(max-width: 767px)" srcset="pm/3-mobile.svg" /><img src="pm/3.svg" width="100%" alt="Projetos" /></picture></h2>
 
 <p align="center">
-<a href="https://github.com/pedromourabarros/jungle-gaming-backend-challenge"><img src="pm/projeto0.svg" width="412" alt="Jungle Gaming · Processa apostas por HTTP e filas. Saldo e lançamentos são gravados juntos em uma única transação no banco de dados." /></a> <a href="https://github.com/pedromourabarros/workwell-mobile"><img src="pm/projeto1.svg" width="412" alt="WorkWell · Diário de bem-estar para registrar humor, nível de estresse e comentários sobre cada dia de trabalho." /></a>
+<a href="https://github.com/pedromourabarros/jungle-gaming-backend-challenge"><picture><source media="(max-width: 767px)" srcset="pm/projeto0-mobile.svg" /><img src="pm/projeto0.svg" width="412" alt="Jungle Gaming · Processa apostas por HTTP e filas. Saldo e lançamentos são gravados juntos em uma única transação no banco de dados." /></picture></a> <a href="https://github.com/pedromourabarros/workwell-mobile"><picture><source media="(max-width: 767px)" srcset="pm/projeto1-mobile.svg" /><img src="pm/projeto1.svg" width="412" alt="WorkWell · Diário de bem-estar para registrar humor, nível de estresse e comentários sobre cada dia de trabalho." /></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/pedromourabarros/futureskill-api"><img src="pm/projeto2.svg" width="412" alt="FutureSkill · Permite que administradores publiquem cursos e que alunos consultem as opções e façam suas inscrições." /></a> <a href="https://github.com/pedromourabarros/betguardian-api"><img src="pm/projeto3.svg" width="412" alt="BetGuardian · Analisa padrões de apostas e emite alertas de risco. Inclui testes da API e sugestões de atividades alternativas." /></a>
+<a href="https://github.com/pedromourabarros/futureskill-api"><picture><source media="(max-width: 767px)" srcset="pm/projeto2-mobile.svg" /><img src="pm/projeto2.svg" width="412" alt="FutureSkill · Permite que administradores publiquem cursos e que alunos consultem as opções e façam suas inscrições." /></picture></a> <a href="https://github.com/pedromourabarros/betguardian-api"><picture><source media="(max-width: 767px)" srcset="pm/projeto3-mobile.svg" /><img src="pm/projeto3.svg" width="412" alt="BetGuardian · Analisa padrões de apostas e emite alertas de risco. Inclui testes da API e sugestões de atividades alternativas." /></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/pedromourabarros/alerta-gestos-python"><img src="pm/projeto4.svg" width="412" alt="Alerta por gestos · Reconhece um gesto de emergência pela câmera e aciona um alerta sonoro para chamar a atenção de quem estiver perto." /></a> <a href="https://github.com/pedromourabarros/matriculas-diarias-sql"><img src="pm/projeto5.svg" width="412" alt="Matrículas em SQL · Agrupa registros de estudantes por data para acompanhar a evolução diária do número de matrículas." /></a>
+<a href="https://github.com/pedromourabarros/alerta-gestos-python"><picture><source media="(max-width: 767px)" srcset="pm/projeto4-mobile.svg" /><img src="pm/projeto4.svg" width="412" alt="Alerta por gestos · Reconhece um gesto de emergência pela câmera e aciona um alerta sonoro para chamar a atenção de quem estiver perto." /></picture></a> <a href="https://github.com/pedromourabarros/matriculas-diarias-sql"><picture><source media="(max-width: 767px)" srcset="pm/projeto5-mobile.svg" /><img src="pm/projeto5.svg" width="412" alt="Matrículas em SQL · Agrupa registros de estudantes por data para acompanhar a evolução diária do número de matrículas." /></picture></a>
 </p>
 
 <details><summary><b>Explorar mais 33 projetos e exercícios por área</b></summary>
@@ -84,7 +84,7 @@
 <h2><picture><source media="(max-width: 767px)" srcset="pm/4-mobile.svg" /><img src="pm/4.svg" width="100%" alt="Produtos" /></picture></h2>
 
 <p align="center">
-<a href="https://cobraagile.com.br/"><img src="pm/CobraAgile.svg" width="412" alt="CobraAgile · Organiza cobranças e permite acompanhar os pagamentos recebidos e os valores que ainda estão pendentes." /></a> <a href="https://suits.bealtea.com/"><img src="pm/AlteaSuits.svg" width="412" alt="AlteaSuits · Reúne documentos por processo e usa IA para resumir os autos e montar uma cronologia dos acontecimentos." /></a>
+<a href="https://cobraagile.com.br/"><picture><source media="(max-width: 767px)" srcset="pm/CobraAgile-mobile.svg" /><img src="pm/CobraAgile.svg" width="412" alt="CobraAgile · Organiza cobranças e permite acompanhar os pagamentos recebidos e os valores que ainda estão pendentes." /></picture></a> <a href="https://suits.bealtea.com/"><picture><source media="(max-width: 767px)" srcset="pm/AlteaSuits-mobile.svg" /><img src="pm/AlteaSuits.svg" width="412" alt="AlteaSuits · Reúne documentos por processo e usa IA para resumir os autos e montar uma cronologia dos acontecimentos." /></picture></a>
 </p>
 
 <h2><picture><source media="(max-width: 767px)" srcset="pm/5-mobile.svg" /><img src="pm/5.svg" width="100%" alt="Tecnologias" /></picture></h2>
