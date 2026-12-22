@@ -13,70 +13,70 @@
 <h2><picture><source media="(max-width: 767px)" srcset="pm/3-mobile.svg" /><img src="pm/3.svg" width="100%" alt="Projetos" /></picture></h2>
 
 <p align="center">
-<a href="https://github.com/pedromourabarros/jungle-gaming-backend-challenge"><picture><source media="(max-width: 767px)" srcset="pm/projeto0-mobile.svg" /><img src="pm/projeto0.svg" width="412" alt="Jungle Gaming · Processa apostas por HTTP e filas. Saldo e lançamentos são gravados juntos em uma única transação no banco de dados." /></picture></a> <a href="https://github.com/pedromourabarros/workwell-mobile"><picture><source media="(max-width: 767px)" srcset="pm/projeto1-mobile.svg" /><img src="pm/projeto1.svg" width="412" alt="WorkWell · Diário de bem-estar para registrar humor, nível de estresse e comentários sobre cada dia de trabalho." /></picture></a>
+<a href="https://github.com/pedromourabarros/jungle-gaming-backend-challenge"><picture><source media="(max-width: 767px)" srcset="pm/projeto0-mobile.svg" /><img src="pm/projeto0.svg" width="412" alt="Jungle Gaming · DESAFIO TÉCNICO · Processa apostas via HTTP e SQS. Uma única transação grava o saldo, os lançamentos e as mensagens de entrada e saída." /></picture></a> <a href="https://github.com/pedromourabarros/matriculas-diarias-sql"><picture><source media="(max-width: 767px)" srcset="pm/projeto5-mobile.svg" /><img src="pm/projeto5.svg" width="412" alt="Matrículas em SQL · EXERCÍCIO TÉCNICO · Calcula a receita e o total de matrículas por escola. Usa funções de janela para comparar acumulados e médias móveis." /></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/pedromourabarros/futureskill-api"><picture><source media="(max-width: 767px)" srcset="pm/projeto2-mobile.svg" /><img src="pm/projeto2.svg" width="412" alt="FutureSkill · Permite que administradores publiquem cursos e que alunos consultem as opções e façam suas inscrições." /></picture></a> <a href="https://github.com/pedromourabarros/betguardian-api"><picture><source media="(max-width: 767px)" srcset="pm/projeto3-mobile.svg" /><img src="pm/projeto3.svg" width="412" alt="BetGuardian · Analisa padrões de apostas e emite alertas de risco. Inclui testes da API e sugestões de atividades alternativas." /></picture></a>
+<a href="https://github.com/pedromourabarros/futureskill-api"><picture><source media="(max-width: 767px)" srcset="pm/projeto2-mobile.svg" /><img src="pm/projeto2.svg" width="412" alt="FutureSkill · FIAP · EM DUPLA · API para publicar cursos e fazer inscrições. Alunos e administradores têm permissões distintas para cada operação." /></picture></a> <a href="https://github.com/pedromourabarros/workwell-mobile"><picture><source media="(max-width: 767px)" srcset="pm/projeto1-mobile.svg" /><img src="pm/projeto1.svg" width="412" alt="WorkWell · FIAP · EM DUPLA · Diário de humor e estresse com gráficos, histórico de registros e exportação dos dados em CSV." /></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/pedromourabarros/alerta-gestos-python"><picture><source media="(max-width: 767px)" srcset="pm/projeto4-mobile.svg" /><img src="pm/projeto4.svg" width="412" alt="Alerta por gestos · Reconhece um gesto de emergência pela câmera e aciona um alerta sonoro para chamar a atenção de quem estiver perto." /></picture></a> <a href="https://github.com/pedromourabarros/matriculas-diarias-sql"><picture><source media="(max-width: 767px)" srcset="pm/projeto5-mobile.svg" /><img src="pm/projeto5.svg" width="412" alt="Matrículas em SQL · Agrupa registros de estudantes por data para acompanhar a evolução diária do número de matrículas." /></picture></a>
+<a href="https://github.com/pedromourabarros/betguardian-api"><picture><source media="(max-width: 767px)" srcset="pm/projeto3-mobile.svg" /><img src="pm/projeto3.svg" width="412" alt="BetGuardian · FIAP · EQUIPE DE 4 · Analisa padrões de apostas, emite alertas de risco e sugere atividades alternativas. Inclui testes da API em .NET." /></picture></a> <a href="https://github.com/pedromourabarros/alerta-gestos-python"><picture><source media="(max-width: 767px)" srcset="pm/projeto4-mobile.svg" /><img src="pm/projeto4.svg" width="412" alt="Alerta por gestos · FIAP · EM DUPLA · Usa a webcam para detectar uma mão aberta e emitir um alerta sonoro. O processamento das imagens acontece no próprio dispositivo." /></picture></a>
 </p>
 
 <details><summary><b>Explorar mais 33 projetos e exercícios por área</b></summary>
 
 <h3>Back-end</h3>
 <ul>
-<li><b><a href="https://github.com/pedromourabarros/vagas-candidaturas-api">vagas-candidaturas-api</a></b> · API em C# para publicar vagas, cadastrar competências e receber candidaturas.</li>
-<li><b><a href="https://github.com/pedromourabarros/store-manager-dotnet">store-manager-dotnet</a></b> · Controle de estoque, categorias e produtos no terminal com .NET 8, EF Core e SQLite.</li>
-<li><b><a href="https://github.com/pedromourabarros/betguardian-api-sprint-3">betguardian-api-sprint-3</a></b> · Versão da terceira sprint da API de análise de apostas em C#, com documentação e testes.</li>
-<li><b><a href="https://github.com/pedromourabarros/processador-texto-async">processador-texto-async</a></b> · Processamento assíncrono de arquivos de texto em C# com exemplos de entrada.</li>
-<li><b><a href="https://github.com/pedromourabarros/energia-alerta-api">energia-alerta-api</a></b> · API em Java para registrar quedas de energia e consultar informações meteorológicas.</li>
-<li><b><a href="https://github.com/pedromourabarros/betguardian-usuarios-api">betguardian-usuarios-api</a></b> · Serviço Java de cadastro e autenticação de usuários para o desafio XP, com testes JMeter.</li>
-<li><b><a href="https://github.com/pedromourabarros/winery-soap-variante">winery-soap-variante</a></b> · Implementação alternativa do WinerySys em Java com produtor e consumidor SOAP.</li>
-<li><b><a href="https://github.com/pedromourabarros/winery-soap">winery-soap</a></b> · Serviço e cliente SOAP em Java para gerenciar estoque e pedidos de uma vinícola.</li>
-<li><b><a href="https://github.com/pedromourabarros/sistema-pagamento-console">sistema-pagamento-console</a></b> · Sistema de pagamentos em C# com interface de console.</li>
-<li><b><a href="https://github.com/pedromourabarros/pedidos-spring-api">pedidos-spring-api</a></b> · API REST de gestão de pedidos com Java 17, Spring Boot e Maven.</li>
+<li><b><a href="https://github.com/pedromourabarros/vagas-candidaturas-api">Vagas e candidaturas</a></b> · API em C# para publicar vagas, cadastrar competências e receber candidaturas.</li>
+<li><b><a href="https://github.com/pedromourabarros/store-manager-dotnet">StoreManager</a></b> · Controle de estoque, categorias e produtos no terminal com .NET 8, EF Core e SQLite.</li>
+<li><b><a href="https://github.com/pedromourabarros/betguardian-api-sprint-3">BetGuardian · Sprint 3</a></b> · Versão da terceira sprint da API de análise de apostas em C#, com documentação e testes.</li>
+<li><b><a href="https://github.com/pedromourabarros/processador-texto-async">Processador de arquivos</a></b> · Processamento assíncrono de arquivos de texto em C# com exemplos de entrada.</li>
+<li><b><a href="https://github.com/pedromourabarros/energia-alerta-api">Energia Alerta · API</a></b> · API em Java para registrar quedas de energia e consultar informações meteorológicas.</li>
+<li><b><a href="https://github.com/pedromourabarros/betguardian-usuarios-api">BetGuardian · Usuários</a></b> · Serviço Java de cadastro e autenticação de usuários para o desafio XP, com testes JMeter.</li>
+<li><b><a href="https://github.com/pedromourabarros/winery-soap-variante">WinerySys · Variante</a></b> · Implementação alternativa do WinerySys em Java com produtor e consumidor SOAP.</li>
+<li><b><a href="https://github.com/pedromourabarros/winery-soap">WinerySys · SOAP</a></b> · Serviço e cliente SOAP em Java para gerenciar estoque e pedidos de uma vinícola.</li>
+<li><b><a href="https://github.com/pedromourabarros/sistema-pagamento-console">Pagamentos no terminal</a></b> · Sistema de pagamentos em C# com interface de console.</li>
+<li><b><a href="https://github.com/pedromourabarros/pedidos-spring-api">API de pedidos</a></b> · API REST de gestão de pedidos com Java 17, Spring Boot e Maven.</li>
 </ul>
 
 <h3>Dados e visão computacional</h3>
 <ul>
-<li><b><a href="https://github.com/pedromourabarros/betguardian-integracao-facial">betguardian-integracao-facial</a></b> · Integração do módulo de reconhecimento facial em Python ao BetGuardian.</li>
-<li><b><a href="https://github.com/pedromourabarros/betguardian-visao-computacional">betguardian-visao-computacional</a></b> · Protótipo em Python para capturar imagens, treinar um modelo e reconhecer rostos.</li>
+<li><b><a href="https://github.com/pedromourabarros/betguardian-integracao-facial">BetGuardian · Integração facial</a></b> · Integração do módulo de reconhecimento facial em Python ao BetGuardian.</li>
+<li><b><a href="https://github.com/pedromourabarros/betguardian-visao-computacional">BetGuardian · Visão computacional</a></b> · Protótipo em Python para capturar imagens, treinar um modelo e reconhecer rostos.</li>
 </ul>
 
 <h3>Mobile</h3>
 <ul>
-<li><b><a href="https://github.com/pedromourabarros/agendamento-consultas">agendamento-consultas</a></b> · Aplicativo de agendamento de consultas médicas com React Native, TypeScript e Expo.</li>
-<li><b><a href="https://github.com/pedromourabarros/consultas-mobile-analise">consultas-mobile-analise</a></b> · Estudo do fluxo de telas e do código de um aplicativo de consultas em React Native.</li>
-<li><b><a href="https://github.com/pedromourabarros/energia-alerta-mobile">energia-alerta-mobile</a></b> · Aplicativo para registrar interrupções de energia causadas por eventos naturais.</li>
+<li><b><a href="https://github.com/pedromourabarros/agendamento-consultas">Agenda médica</a></b> · Aplicativo de agendamento de consultas médicas com React Native, TypeScript e Expo.</li>
+<li><b><a href="https://github.com/pedromourabarros/consultas-mobile-analise">Agenda médica · Análise</a></b> · Estudo do fluxo de telas e do código de um aplicativo de consultas em React Native.</li>
+<li><b><a href="https://github.com/pedromourabarros/energia-alerta-mobile">Energia Alerta · Mobile</a></b> · Aplicativo para registrar interrupções de energia causadas por eventos naturais.</li>
 </ul>
 
 <h3>Web</h3>
 <ul>
-<li><b><a href="https://github.com/pedromourabarros/portfolio-pedro-moura">portfolio-pedro-moura</a></b> · Portfólio em Next.js com projetos de software, análise de dados e BI.</li>
-<li><b><a href="https://github.com/pedromourabarros/betguardian-web">betguardian-web</a></b> · Interface de login em React para o desafio de análise de apostas da XP.</li>
-<li><b><a href="https://github.com/pedromourabarros/portfolio-pedro-v1">portfolio-pedro-v1</a></b> · Versão anterior do portfólio pessoal desenvolvida em TypeScript.</li>
-<li><b><a href="https://github.com/pedromourabarros/spotify-ui-typescript">spotify-ui-typescript</a></b> · Estudo da interface do Spotify com componentes em TypeScript.</li>
-<li><b><a href="https://github.com/pedromourabarros/calculadora-financeira-ts">calculadora-financeira-ts</a></b> · Calculadora financeira para a web desenvolvida em TypeScript.</li>
-<li><b><a href="https://github.com/pedromourabarros/tech-care">tech-care</a></b> · Projeto web Tech Care em JavaScript com Vite e dados locais em JSON.</li>
-<li><b><a href="https://github.com/pedromourabarros/green-transit-web">green-transit-web</a></b> · Página do projeto Green Transit desenvolvida na quarta sprint de front-end.</li>
-<li><b><a href="https://github.com/pedromourabarros/codereads-web">codereads-web</a></b> · Aplicação web CodeReads em React e Vite com navegação entre páginas.</li>
-<li><b><a href="https://github.com/pedromourabarros/vegan-planet-web">vegan-planet-web</a></b> · Aplicação React com telas para listar, inserir, editar e excluir registros.</li>
-<li><b><a href="https://github.com/pedromourabarros/cidade-sustentavel-html">cidade-sustentavel-html</a></b> · Site sobre sustentabilidade urbana em HTML e CSS.</li>
-<li><b><a href="https://github.com/pedromourabarros/cidade-sustentavel-js">cidade-sustentavel-js</a></b> · Projeto sobre cidades sustentáveis com HTML, CSS e JavaScript.</li>
-<li><b><a href="https://github.com/pedromourabarros/escassez-alimentos-web">escassez-alimentos-web</a></b> · Página informativa em HTML e CSS sobre escassez de alimentos.</li>
-<li><b><a href="https://github.com/pedromourabarros/transporte-sustentavel">transporte-sustentavel</a></b> · Site em HTML e CSS sobre alternativas de transporte sustentável.</li>
-<li><b><a href="https://github.com/pedromourabarros/fake-news-web">fake-news-web</a></b> · Projeto de página web sobre notícias falsas em HTML e CSS.</li>
+<li><b><a href="https://github.com/pedromourabarros/portfolio-pedro-moura">Portfólio atual</a></b> · Portfólio em Next.js com projetos de software, análise de dados e BI.</li>
+<li><b><a href="https://github.com/pedromourabarros/betguardian-web">BetGuardian · Web</a></b> · Interface de login em React para o desafio de análise de apostas da XP.</li>
+<li><b><a href="https://github.com/pedromourabarros/portfolio-pedro-v1">Portfólio inicial</a></b> · Versão anterior do portfólio pessoal desenvolvida em TypeScript.</li>
+<li><b><a href="https://github.com/pedromourabarros/spotify-ui-typescript">Spotify · Interface</a></b> · Estudo da interface do Spotify com componentes em TypeScript.</li>
+<li><b><a href="https://github.com/pedromourabarros/calculadora-financeira-ts">Calculadora financeira</a></b> · Calculadora financeira para a web desenvolvida em TypeScript.</li>
+<li><b><a href="https://github.com/pedromourabarros/tech-care">Tech Care</a></b> · Projeto web Tech Care em JavaScript com Vite e dados locais em JSON.</li>
+<li><b><a href="https://github.com/pedromourabarros/green-transit-web">Green Transit</a></b> · Página do projeto Green Transit desenvolvida na quarta sprint de front-end.</li>
+<li><b><a href="https://github.com/pedromourabarros/codereads-web">CodeReads</a></b> · Aplicação web CodeReads em React e Vite com navegação entre páginas.</li>
+<li><b><a href="https://github.com/pedromourabarros/vegan-planet-web">Vegan Planet</a></b> · Aplicação React com telas para listar, inserir, editar e excluir registros.</li>
+<li><b><a href="https://github.com/pedromourabarros/cidade-sustentavel-html">Cidade sustentável · HTML</a></b> · Site sobre sustentabilidade urbana em HTML e CSS.</li>
+<li><b><a href="https://github.com/pedromourabarros/cidade-sustentavel-js">Cidade sustentável · JavaScript</a></b> · Projeto sobre cidades sustentáveis com HTML, CSS e JavaScript.</li>
+<li><b><a href="https://github.com/pedromourabarros/escassez-alimentos-web">Escassez de alimentos</a></b> · Página informativa em HTML e CSS sobre escassez de alimentos.</li>
+<li><b><a href="https://github.com/pedromourabarros/transporte-sustentavel">Transporte sustentável</a></b> · Site em HTML e CSS sobre alternativas de transporte sustentável.</li>
+<li><b><a href="https://github.com/pedromourabarros/fake-news-web">Fake news</a></b> · Projeto de página web sobre notícias falsas em HTML e CSS.</li>
 </ul>
 
 <h3>Estudos</h3>
 <ul>
-<li><b><a href="https://github.com/pedromourabarros/typescript-checkpoint-01">typescript-checkpoint-01</a></b> · Primeiro checkpoint de TypeScript da FIAP. Código dos exercícios na pasta src.</li>
-<li><b><a href="https://github.com/pedromourabarros/typescript-aula-25">typescript-aula-25</a></b> · Exercício da aula 25 com o código TypeScript e a versão em JavaScript.</li>
-<li><b><a href="https://github.com/pedromourabarros/desafio-target-python">desafio-target-python</a></b> · Cinco exercícios de lógica de programação resolvidos em Python.</li>
-<li><b><a href="https://github.com/pedromourabarros/vegan-checkpoint-js">vegan-checkpoint-js</a></b> · Projeto de JavaScript do quinto checkpoint de desenvolvimento web.</li>
+<li><b><a href="https://github.com/pedromourabarros/typescript-checkpoint-01">TypeScript · Checkpoint 1</a></b> · Primeiro checkpoint de TypeScript da FIAP. Código dos exercícios na pasta src.</li>
+<li><b><a href="https://github.com/pedromourabarros/typescript-aula-25">TypeScript · Aula 25</a></b> · Exercício da aula 25 com o código TypeScript e a versão em JavaScript.</li>
+<li><b><a href="https://github.com/pedromourabarros/desafio-target-python">Desafio Target</a></b> · Cinco exercícios de lógica de programação resolvidos em Python.</li>
+<li><b><a href="https://github.com/pedromourabarros/vegan-checkpoint-js">Vegan · Checkpoint</a></b> · Projeto de JavaScript do quinto checkpoint de desenvolvimento web.</li>
 </ul>
 
 </details>
