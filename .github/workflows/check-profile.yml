@@ -1,0 +1,16 @@
+name: Conferir perfil público no Chrome
+on:
+  push:
+    branches: [qa/perfil-responsivo]
+permissions:
+  contents: read
+jobs:
+  chrome:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -m pip install -q playwright pypdf pillow
+      - run: python -u check_profile.py
