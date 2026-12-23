@@ -1,27 +1,27 @@
-<picture><source media="(max-width: 767px)" srcset="pm/capa-mobile.svg" /><img src="pm/capa.svg" width="100%" alt="Pedro Moura Barros • Full Stack, Dados e IA • Osasco, SP" /></picture>
+<picture><source media="(max-width: 959px)" srcset="pm/capa-mobile.svg" /><img src="pm/capa.svg" width="100%" alt="Pedro Moura Barros • Full Stack, Dados e IA • Osasco, SP" /></picture>
 
-<p align="center"><a href="https://www.linkedin.com/in/pedromourabarros/"><img src="pm/link-btn0.svg" width="111" alt="LinkedIn" /></a> <a href="https://github.com/pedromourabarros/pedromourabarros/raw/refs/heads/main/cv/Pedro_Moura_Barros_CV_PT.pdf"><img src="pm/link-cv-pt.svg" width="139" alt="Baixar currículo em português (PDF)" /></a> <a href="https://github.com/pedromourabarros/pedromourabarros/raw/refs/heads/main/cv/Pedro_Moura_Barros_CV_EN.pdf"><img src="pm/link-cv-en.svg" width="90" alt="Download CV in English (PDF)" /></a> <a href="https://pedromourabarros.vercel.app/"><img src="pm/link-btn1.svg" width="120" alt="Portfólio" /></a> <a href="https://bealtea.com/"><img src="pm/link-btn2.svg" width="90" alt="Altea" /></a></p>
+<p align="center"><a href="https://pedromourabarros.vercel.app/"><picture><source media="(max-width: 959px)" srcset="pm/link-btn1-compact.svg" /><img src="pm/link-btn1.svg" alt="Portfólio" /></picture></a> <a href="https://bealtea.com/"><picture><source media="(max-width: 959px)" srcset="pm/link-btn2-compact.svg" /><img src="pm/link-btn2.svg" alt="Altea" /></picture></a> <a href="https://www.linkedin.com/in/pedromourabarros/"><picture><source media="(max-width: 959px)" srcset="pm/link-btn0-compact.svg" /><img src="pm/link-btn0.svg" alt="LinkedIn" /></picture></a> <a href="https://github.com/pedromourabarros/pedromourabarros/raw/refs/heads/main/cv/Pedro_Moura_Barros_CV_PT.pdf"><picture><source media="(max-width: 959px)" srcset="pm/link-cv-pt-compact.svg" /><img src="pm/link-cv-pt.svg" alt="Baixar currículo em português (PDF)" /></picture></a> <a href="https://github.com/pedromourabarros/pedromourabarros/raw/refs/heads/main/cv/Pedro_Moura_Barros_CV_EN.pdf"><picture><source media="(max-width: 959px)" srcset="pm/link-cv-en-compact.svg" /><img src="pm/link-cv-en.svg" alt="Download CV in English (PDF)" /></picture></a></p>
 
-<h2><picture><source media="(max-width: 767px)" srcset="pm/1-mobile.svg" /><img src="pm/1.svg" width="100%" alt="Sobre mim" /></picture></h2>
+<h2><picture><source media="(max-width: 959px)" srcset="pm/1-mobile.svg" /><img src="pm/1.svg" width="100%" alt="Sobre mim" /></picture></h2>
 
-<picture><source media="(max-width: 767px)" srcset="pm/about-card-mobile.svg" /><img src="pm/sobre.svg" width="100%" alt="Desenvolvedor full stack na Altea. Engenharia de Software pela FIAP. Experiência em BI no Bradesco e na Cielo." /></picture>
+<picture><source media="(max-width: 959px)" srcset="pm/about-card-mobile.svg" /><img src="pm/sobre.svg" width="100%" alt="Desenvolvedor full stack na Altea. Engenharia de Software pela FIAP. Experiência em BI no Bradesco e na Cielo." /></picture>
 
-<h2><picture><source media="(max-width: 767px)" srcset="pm/2-mobile.svg" /><img src="pm/2.svg" width="100%" alt="Trajetória" /></picture></h2>
+<h2><picture><source media="(max-width: 959px)" srcset="pm/2-mobile.svg" /><img src="pm/2.svg" width="100%" alt="Trajetória" /></picture></h2>
 
-<picture><source media="(max-width: 767px)" srcset="pm/achievements-mobile.svg" /><img src="pm/achievements.svg" width="100%" alt="Altea · Desenvolvimento | Bradesco · Business Intelligence | Cielo · Análise de dados" /></picture>
+<picture><source media="(max-width: 959px)" srcset="pm/achievements-mobile.svg" /><img src="pm/achievements.svg" width="100%" alt="Altea · Desenvolvimento | Bradesco · Business Intelligence | Cielo · Análise de dados" /></picture>
 
-<h2><picture><source media="(max-width: 767px)" srcset="pm/3-mobile.svg" /><img src="pm/3.svg" width="100%" alt="Projetos em destaque" /></picture></h2>
+<h2><picture><source media="(max-width: 959px)" srcset="pm/3-mobile.svg" /><img src="pm/3.svg" width="100%" alt="Projetos em destaque" /></picture></h2>
 
 <p align="center">
-<a href="https://github.com/pedromourabarros/payflow-data-engineering"><picture><source media="(max-width: 767px)" srcset="pm/payflow-mobile.svg" /><img src="pm/payflow.svg" width="412" alt="PayFlow · Conciliação de 18 mil pedidos simulados com Python, SQL e Power BI." /></picture></a> <a href="https://github.com/pedromourabarros/jungle-gaming-backend-challenge"><picture><source media="(max-width: 767px)" srcset="pm/projeto0-mobile.svg" /><img src="pm/projeto0.svg" width="412" alt="Jungle Gaming · DESAFIO TÉCNICO · Processa apostas via HTTP e SQS. Uma única transação grava o saldo, os lançamentos e as mensagens de entrada e saída." /></picture></a>
+<a href="https://github.com/pedromourabarros/payflow-data-engineering"><picture><source media="(max-width: 959px)" srcset="pm/payflow-mobile.svg" /><img src="pm/payflow.svg" width="412" alt="PayFlow · Conciliação de 18 mil pedidos simulados com Python, SQL e Power BI." /></picture></a> <a href="https://github.com/pedromourabarros/jungle-gaming-backend-challenge"><picture><source media="(max-width: 959px)" srcset="pm/projeto0-mobile.svg" /><img src="pm/projeto0.svg" width="412" alt="Jungle Gaming · DESAFIO TÉCNICO · Processa apostas via HTTP e SQS. Uma única transação grava o saldo, os lançamentos e as mensagens de entrada e saída." /></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/pedromourabarros/futureskill-api"><picture><source media="(max-width: 767px)" srcset="pm/projeto2-mobile.svg" /><img src="pm/projeto2.svg" width="412" alt="FutureSkill · FIAP · EM DUPLA · API para publicar cursos e fazer inscrições. Alunos e administradores têm permissões distintas para cada operação." /></picture></a> <a href="https://github.com/pedromourabarros/workwell-mobile"><picture><source media="(max-width: 767px)" srcset="pm/projeto1-mobile.svg" /><img src="pm/projeto1.svg" width="412" alt="WorkWell · FIAP · EM DUPLA · Diário de humor e estresse com gráficos, histórico de registros e exportação dos dados em CSV." /></picture></a>
+<a href="https://github.com/pedromourabarros/futureskill-api"><picture><source media="(max-width: 959px)" srcset="pm/projeto2-mobile.svg" /><img src="pm/projeto2.svg" width="412" alt="FutureSkill · FIAP · EM DUPLA · API para publicar cursos e fazer inscrições. Alunos e administradores têm permissões distintas para cada operação." /></picture></a> <a href="https://github.com/pedromourabarros/workwell-mobile"><picture><source media="(max-width: 959px)" srcset="pm/projeto1-mobile.svg" /><img src="pm/projeto1.svg" width="412" alt="WorkWell · FIAP · EM DUPLA · Diário de humor e estresse com gráficos, histórico de registros e exportação dos dados em CSV." /></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/pedromourabarros/betguardian-api"><picture><source media="(max-width: 767px)" srcset="pm/projeto3-mobile.svg" /><img src="pm/projeto3.svg" width="412" alt="BetGuardian · FIAP · EQUIPE DE 4 · Analisa padrões de apostas, emite alertas de risco e sugere atividades alternativas. Inclui testes da API em .NET." /></picture></a> <a href="https://github.com/pedromourabarros/alerta-gestos-python"><picture><source media="(max-width: 767px)" srcset="pm/projeto4-mobile.svg" /><img src="pm/projeto4.svg" width="412" alt="Alerta por gestos · FIAP · EM DUPLA · Usa a webcam para detectar uma mão aberta e emitir um alerta sonoro. O processamento das imagens acontece no próprio dispositivo." /></picture></a>
+<a href="https://github.com/pedromourabarros/betguardian-api"><picture><source media="(max-width: 959px)" srcset="pm/projeto3-mobile.svg" /><img src="pm/projeto3.svg" width="412" alt="BetGuardian · FIAP · EQUIPE DE 4 · Analisa padrões de apostas, emite alertas de risco e sugere atividades alternativas. Inclui testes da API em .NET." /></picture></a> <a href="https://github.com/pedromourabarros/alerta-gestos-python"><picture><source media="(max-width: 959px)" srcset="pm/projeto4-mobile.svg" /><img src="pm/projeto4.svg" width="412" alt="Alerta por gestos · FIAP · EM DUPLA · Usa a webcam para detectar uma mão aberta e emitir um alerta sonoro. O processamento das imagens acontece no próprio dispositivo." /></picture></a>
 </p>
 
 <details><summary><b>Explorar mais 34 projetos e exercícios por área</b></summary>
@@ -82,15 +82,15 @@
 
 </details>
 
-<h2><picture><source media="(max-width: 767px)" srcset="pm/4-mobile.svg" /><img src="pm/4.svg" width="100%" alt="Produtos da Altea" /></picture></h2>
+<h2><picture><source media="(max-width: 959px)" srcset="pm/4-mobile.svg" /><img src="pm/4.svg" width="100%" alt="Produtos da Altea" /></picture></h2>
 
 <p align="center">
-<a href="https://cobraagile.com.br/"><picture><source media="(max-width: 767px)" srcset="pm/CobraAgile-mobile.svg" /><img src="pm/CobraAgile.svg" width="412" alt="CobraAgile · Organiza cobranças e permite acompanhar os pagamentos recebidos e os valores que ainda estão pendentes." /></picture></a> <a href="https://suits.bealtea.com/"><picture><source media="(max-width: 767px)" srcset="pm/AlteaSuits-mobile.svg" /><img src="pm/AlteaSuits.svg" width="412" alt="AlteaSuits · Reúne documentos por processo e usa IA para resumir os autos e montar uma cronologia dos acontecimentos." /></picture></a>
+<a href="https://cobraagile.com.br/"><picture><source media="(max-width: 959px)" srcset="pm/CobraAgile-mobile.svg" /><img src="pm/CobraAgile.svg" width="412" alt="CobraAgile · Organiza cobranças e permite acompanhar os pagamentos recebidos e os valores que ainda estão pendentes." /></picture></a> <a href="https://suits.bealtea.com/"><picture><source media="(max-width: 959px)" srcset="pm/AlteaSuits-mobile.svg" /><img src="pm/AlteaSuits.svg" width="412" alt="AlteaSuits · Reúne documentos por processo e usa IA para resumir os autos e montar uma cronologia dos acontecimentos." /></picture></a>
 </p>
 
-<h2><picture><source media="(max-width: 767px)" srcset="pm/5-mobile.svg" /><img src="pm/5.svg" width="100%" alt="Tecnologias" /></picture></h2>
+<h2><picture><source media="(max-width: 959px)" srcset="pm/5-mobile.svg" /><img src="pm/5.svg" width="100%" alt="Tecnologias" /></picture></h2>
 
-<picture><source media="(max-width: 767px)" srcset="pm/stack-mobile.svg" /><img src="pm/stack.svg" width="100%" alt="TypeScript, React, Next.js, Node.js, NestJS, Java, C#, Python, SQL, Databricks e Power BI" /></picture>
+<picture><source media="(max-width: 959px)" srcset="pm/stack-mobile.svg" /><img src="pm/stack.svg" width="100%" alt="TypeScript, React, Next.js, Node.js, NestJS, Java, C#, Python, SQL, Databricks e Power BI" /></picture>
 
 <details><summary>Ver trajetória e tecnologias em texto</summary>
 
@@ -108,17 +108,17 @@
 
 </details>
 
-<h2><picture><source media="(max-width: 767px)" srcset="pm/6-mobile.svg" /><img src="pm/6.svg" width="100%" alt="Atividade" /></picture></h2>
+<h2><picture><source media="(max-width: 959px)" srcset="pm/6-mobile.svg" /><img src="pm/6.svg" width="100%" alt="Atividade" /></picture></h2>
 
-<picture><source media="(max-width: 767px)" srcset="pm/activity-stats-mobile.svg" /><img src="pm/activity-stats.svg" width="100%" alt="Atividade nos repositórios públicos" /></picture>
+<picture><source media="(max-width: 959px)" srcset="pm/activity-stats-mobile.svg" /><img src="pm/activity-stats.svg" width="100%" alt="Atividade nos repositórios públicos" /></picture>
 
-<picture><source media="(max-width: 767px)" srcset="pm/activity-langs-mobile.svg" /><img src="pm/activity-langs.svg" width="100%" alt="Linguagens principais dos repositórios classificados" /></picture>
+<picture><source media="(max-width: 959px)" srcset="pm/activity-langs-mobile.svg" /><img src="pm/activity-langs.svg" width="100%" alt="Linguagens principais dos repositórios classificados" /></picture>
 
-<picture><source media="(max-width: 767px)" srcset="pm/activity-calendar-mobile.svg" /><img src="pm/activity-calendar.svg" width="100%" alt="Calendário de atividade dos últimos 12 meses" /></picture>
+<picture><source media="(max-width: 959px)" srcset="pm/activity-calendar-mobile.svg" /><img src="pm/activity-calendar.svg" width="100%" alt="Calendário de atividade dos últimos 12 meses" /></picture>
 
-<picture><source media="(max-width: 767px)" srcset="pm/activity-depth-mobile.svg" /><img src="pm/activity-depth.svg" width="100%" alt="Atividade diária em 3D e média por dia ativo" /></picture>
+<picture><source media="(max-width: 959px)" srcset="pm/activity-depth-mobile.svg" /><img src="pm/activity-depth.svg" width="100%" alt="Atividade diária em 3D e média por dia ativo" /></picture>
 
-<h2><picture><source media="(max-width: 767px)" srcset="pm/7-mobile.svg" /><img src="pm/7.svg" width="100%" alt="Contato" /></picture></h2>
+<h2><picture><source media="(max-width: 959px)" srcset="pm/7-mobile.svg" /><img src="pm/7.svg" width="100%" alt="Contato" /></picture></h2>
 
 <p align="center">Quer conversar sobre desenvolvimento, dados ou uma oportunidade? Me chama no LinkedIn.</p>
 
