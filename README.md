@@ -1,6 +1,6 @@
 <picture><source media="(max-width: 767px)" srcset="pm/capa-mobile.svg" /><img src="pm/capa.svg" width="100%" alt="Pedro Moura Barros • Full Stack, Dados e IA • Osasco, SP" /></picture>
 
-<p align="center"><a href="https://www.linkedin.com/in/pedromourabarros/"><img src="pm/link-btn0.svg" width="99" alt="LinkedIn ↗" /></a> <a href="https://github.com/pedromourabarros/pedromourabarros/raw/refs/heads/main/cv/Pedro_Moura_Barros_CV_PT.pdf"><img src="pm/link-cv-pt.svg" width="158" alt="Baixar currículo em português (PDF)" /></a> <a href="https://github.com/pedromourabarros/pedromourabarros/raw/refs/heads/main/cv/Pedro_Moura_Barros_CV_EN.pdf"><img src="pm/link-cv-en.svg" width="76" alt="Download CV in English (PDF)" /></a> <a href="https://pedromourabarros.vercel.app/"><img src="pm/link-btn1.svg" width="101" alt="Portfólio ↗" /></a> <a href="https://bealtea.com/"><img src="pm/link-btn2.svg" width="74" alt="Altea ↗" /></a> </p>
+<p align="center"><a href="https://www.linkedin.com/in/pedromourabarros/"><img src="pm/link-btn0.svg" width="111" alt="LinkedIn" /></a> <a href="https://github.com/pedromourabarros/pedromourabarros/raw/refs/heads/main/cv/Pedro_Moura_Barros_CV_PT.pdf"><img src="pm/link-cv-pt.svg" width="139" alt="Baixar currículo em português (PDF)" /></a> <a href="https://github.com/pedromourabarros/pedromourabarros/raw/refs/heads/main/cv/Pedro_Moura_Barros_CV_EN.pdf"><img src="pm/link-cv-en.svg" width="90" alt="Download CV in English (PDF)" /></a> <a href="https://pedromourabarros.vercel.app/"><img src="pm/link-btn1.svg" width="120" alt="Portfólio" /></a> <a href="https://bealtea.com/"><img src="pm/link-btn2.svg" width="90" alt="Altea" /></a></p>
 
 <h2><picture><source media="(max-width: 767px)" srcset="pm/1-mobile.svg" /><img src="pm/1.svg" width="100%" alt="Sobre mim" /></picture></h2>
 
@@ -10,7 +10,7 @@
 
 <picture><source media="(max-width: 767px)" srcset="pm/achievements-mobile.svg" /><img src="pm/achievements.svg" width="100%" alt="Altea · Desenvolvimento | Bradesco · Business Intelligence | Cielo · Análise de dados" /></picture>
 
-<h2><picture><source media="(max-width: 767px)" srcset="pm/3-mobile.svg" /><img src="pm/3.svg" width="100%" alt="Projetos" /></picture></h2>
+<h2><picture><source media="(max-width: 767px)" srcset="pm/3-mobile.svg" /><img src="pm/3.svg" width="100%" alt="Projetos em destaque" /></picture></h2>
 
 <p align="center">
 <a href="https://github.com/pedromourabarros/payflow-data-engineering"><picture><source media="(max-width: 767px)" srcset="pm/payflow-mobile.svg" /><img src="pm/payflow.svg" width="412" alt="PayFlow · Conciliação de 18 mil pedidos simulados com Python, SQL e Power BI." /></picture></a> <a href="https://github.com/pedromourabarros/jungle-gaming-backend-challenge"><picture><source media="(max-width: 767px)" srcset="pm/projeto0-mobile.svg" /><img src="pm/projeto0.svg" width="412" alt="Jungle Gaming · DESAFIO TÉCNICO · Processa apostas via HTTP e SQS. Uma única transação grava o saldo, os lançamentos e as mensagens de entrada e saída." /></picture></a>
@@ -82,7 +82,7 @@
 
 </details>
 
-<h2><picture><source media="(max-width: 767px)" srcset="pm/4-mobile.svg" /><img src="pm/4.svg" width="100%" alt="Produtos" /></picture></h2>
+<h2><picture><source media="(max-width: 767px)" srcset="pm/4-mobile.svg" /><img src="pm/4.svg" width="100%" alt="Produtos da Altea" /></picture></h2>
 
 <p align="center">
 <a href="https://cobraagile.com.br/"><picture><source media="(max-width: 767px)" srcset="pm/CobraAgile-mobile.svg" /><img src="pm/CobraAgile.svg" width="412" alt="CobraAgile · Organiza cobranças e permite acompanhar os pagamentos recebidos e os valores que ainda estão pendentes." /></picture></a> <a href="https://suits.bealtea.com/"><picture><source media="(max-width: 767px)" srcset="pm/AlteaSuits-mobile.svg" /><img src="pm/AlteaSuits.svg" width="412" alt="AlteaSuits · Reúne documentos por processo e usa IA para resumir os autos e montar uma cronologia dos acontecimentos." /></picture></a>
@@ -108,4 +108,18 @@
 
 </details>
 
-<p align="center"><a href="https://www.linkedin.com/in/pedromourabarros/"><b>Vamos conversar no LinkedIn ↗</b></a></p>
+<h2><picture><source media="(max-width: 767px)" srcset="pm/6-mobile.svg" /><img src="pm/6.svg" width="100%" alt="Atividade" /></picture></h2>
+
+<picture><source media="(max-width: 767px)" srcset="pm/activity-stats-mobile.svg" /><img src="pm/activity-stats.svg" width="100%" alt="Atividade nos repositórios públicos" /></picture>
+
+<picture><source media="(max-width: 767px)" srcset="pm/activity-langs-mobile.svg" /><img src="pm/activity-langs.svg" width="100%" alt="Linguagens principais dos repositórios classificados" /></picture>
+
+<picture><source media="(max-width: 767px)" srcset="pm/activity-calendar-mobile.svg" /><img src="pm/activity-calendar.svg" width="100%" alt="Calendário de atividade dos últimos 12 meses" /></picture>
+
+<picture><source media="(max-width: 767px)" srcset="pm/activity-depth-mobile.svg" /><img src="pm/activity-depth.svg" width="100%" alt="Atividade diária em 3D e média por dia ativo" /></picture>
+
+<h2><picture><source media="(max-width: 767px)" srcset="pm/7-mobile.svg" /><img src="pm/7.svg" width="100%" alt="Contato" /></picture></h2>
+
+<p align="center">Quer conversar sobre desenvolvimento, dados ou uma oportunidade? Me chama no LinkedIn.</p>
+
+<p align="center"><a href="https://www.linkedin.com/in/pedromourabarros/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://pedromourabarros.vercel.app/">Portfólio</a> &nbsp; · &nbsp; <a href="https://github.com/pedromourabarros?tab=repositories">Repositórios</a></p>

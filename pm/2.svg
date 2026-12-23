@@ -1,11 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 50" width="880" height="50" role="img">
-<title>02 / cat carreira.log</title>
-
-<rect x=".5" y=".5" width="879" height="49" rx="10" fill="#11131b" stroke="#23273a"/>
-<rect x="0" y="12" width="4" height="26" rx="2" fill="#a78bfa"/>
-<text x="22" y="31" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="13" font-weight="700" fill="#a78bfa" text-anchor="start" >02</text>
-<text x="52" y="31" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="15"><tspan fill="#4ade80">pedro@github</tspan><tspan fill="#a2a7bf">:</tspan><tspan fill="#22d3ee">~</tspan><tspan fill="#a2a7bf">$ </tspan><tspan fill="#e6e7ee" font-weight="700">cat carreira.log</tspan></text>
-<rect x="345.6" y="18" width="9" height="17" fill="#a78bfa"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1.1s" repeatCount="indefinite"/></rect>
-<text x="858" y="30" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="400" fill="#a2a7bf" text-anchor="end" letter-spacing="2">TRAJETÓRIA</text>
-
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="55" viewBox="0 0 880 55"><title>Trajetória</title><defs><linearGradient id="line"><stop stop-color="#9b76fc"/><stop offset="1" stop-color="#29d9f0"/></linearGradient></defs><g font-family="Segoe UI,Arial,sans-serif"><style>.title{fill:#202737} @media(prefers-color-scheme:dark){.title{fill:#e2e7f3}}</style>
+<text x="1" y="35" font-family="monospace" font-size="15" font-weight="600" fill="#8c81f5">02 /</text>
+<text class="title" x="60" y="36" font-size="23" font-weight="700">Trajetória</text>
+<rect x="185" y="27" width="695" height="1" fill="#80849e" opacity=".36"/>
+<rect x="185" y="26" width="66" height="2" rx="1" fill="url(#line)"/></g></svg>

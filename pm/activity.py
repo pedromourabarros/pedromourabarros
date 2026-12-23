@@ -105,7 +105,7 @@ def draw(counts, langs, repos, commits=None):
         for d in days:
             week,j = divmod((d-first).days,7)
             x,y = 47+step*(week%per),71+step*j+123*(week//per)
-            if d.day==1 and week%per<per-1:
+            if d.day==1:
                 s += txt(x,y-step*j-9,MONTHS[d.month-1],11)
             if week%per==0 and j in (1,3,5):
                 s += txt(13,y+10,['','seg','','qua','','sex'][j],11)
