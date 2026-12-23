@@ -18,16 +18,16 @@ with sync_playwright() as p:
             print('ERROR',q.locator('body').inner_text()[:170])
             continue
         a.locator('img').evaluate_all("imgs=>imgs.forEach(i=>i.loading='eager')")
-        q.wait_for_timeout(2300)
+        q.wait_for_timeout(1300)
         print('WIDTH',w,a.evaluate('a=>[a.clientWidth,a.scrollWidth,document.documentElement.scrollWidth]'))
         for d in a.locator('details > summary').all():
             d.click(timeout=4000)
             print('DETAILS',d.evaluate('x=>x.parentElement.open'))
             d.click()
         print('IMAGES',a.locator('img').evaluate_all("""imgs=>imgs.map(i=>[i.currentSrc.split('/').pop(),i.naturalWidth?Math.round(i.width):'ERROR',Math.round(i.y)])"""))
-        if w in (1440,390):
+        if w in (1440,390,320,768):
             im=Image.open(io.BytesIO(a.screenshot(timeout=15000))).convert('RGB')
-            im.thumbnail((475,3100))
+            im=im.crop((0,0,im.width,round(im.width*.45)+145))
             buf=io.BytesIO()
             im.save(buf,'JPEG',quality=77)
             encoded=base64.b64encode(buf.getvalue()).decode()
@@ -46,13 +46,16 @@ with sync_playwright() as p:
                 except Exception as e:
                     print('FAIL',href,str(e)[:150])
                     if q.url!=url: q.goto(url)
-            if w==1440:
-                for href in dict.fromkeys(a.locator('a[href]').evaluate_all('aa=>aa.map(a=>a.href)')):
-                    if not href.startswith('https://') or '.pdf' in href or ('github.com/' in href and '?tab=' not in href):continue
-                    x=b.new_page()
+            if w in (390,1440):
+                for link in a.locator('p[align="center"] a[href]').all():
+                    href=link.get_attribute('href')
+                    if 'linkedin' in href or '.pdf' in href or 'github.com/' in href and '?tab=' not in href:continue
                     try:
-                        resp=x.goto(href,wait_until='domcontentloaded',timeout=12000)
-                        print('LINK',href,resp.status,x.url.split('?')[0],x.title()[:85])
+                        with q.context.expect_page(timeout=3500) as new:
+                            link.click(modifiers=['Control'],timeout=3500)
+                        x=new.value
+                        x.wait_for_load_state('domcontentloaded',timeout=10000)
+                        print('LINK',w,href,x.url.split('?')[0],x.title()[:85])
+                        x.close()
                     except Exception as e: print('FAIL',href,str(e)[:90])
-                    x.close()
         q.close()
